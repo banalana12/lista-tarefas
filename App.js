@@ -1,5 +1,5 @@
-import Home from './src/screens/Home.js'
+import Contatos from './src/screens/Contatos'
 
 export default function App() {
-  return <Home />
+  return <Contatos />
 }
